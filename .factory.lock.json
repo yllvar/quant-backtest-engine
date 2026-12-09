@@ -1,0 +1,9 @@
+{
+  "skill": "quant-backtest-engine",
+  "version": "0.1.0",
+  "components": {
+    "qtlib": "47b2100ee24c3b81",
+    "glossary": "b493d84e8d56c156"
+  },
+  "source_commit": "none (unversioned clone)"
+}

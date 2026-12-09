@@ -1,0 +1,8 @@
+should:
+  - "Scaffold a new backtest script using qtlib's load_prices and backtest"
+  - "How do I run this strategy with --synthetic and --plot?"
+  - "Wire report() so I get net/gross and hold-out stats"
+should_not:
+  - "Audit my finished backtest for the 12 pitfalls"  # -> honest-backtest
+  - "Backtest a tick-level market-making strategy"  # -> market-microstructure-execution (phase 2)
+  - "Rank sector ETFs by 12-1 momentum and go long-short"  # -> cross-sectional-factor-ranking
